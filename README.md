@@ -1,52 +1,54 @@
-📂 LeetCode Solutions
+💻 LeetCode Solutions
+🚀 My Data Structures & Algorithms Journey
 
-A collection of my LeetCode solutions focused on Data Structures & Algorithms (DSA), primarily implemented in Java.
+A collection of my LeetCode solutions, primarily implemented in Java. This repository tracks my problem-solving journey, DSA preparation, and continuous improvement.
 
-This repository serves as a record of my problem-solving journey, helping me strengthen DSA fundamentals, explore different approaches, and prepare for technical interviews.
-
+👨‍💻 About Me
+🏆 LeetCode: yaswanth24k
+💻 Primary Language: Java
+🎯 Focus: Data Structures & Algorithms
+📚 Goal: 200+ LeetCode problems by the end of 2026
 📊 LeetCode Progress
-Metric	Count
-Problems Solved	156
-Easy	103
-Medium	45
-Hard	8
-
-My goal: Solve 200+ problems by the end of 2026! 🚀
-
+Difficulty	Problems Solved
+🟢 Easy	103
+🟡 Medium	45
+🔴 Hard	8
+🔥 Total	156
 📂 Repository Structure
 
-Solutions are organized into topic-based folders for easy navigation.
+Solutions are organized into topic-based folders.
 
-Topic	Folder
+📁 Topic	📌 Folder
 Arrays	Arrays/
 Strings	Strings/
-Searching & Binary Search	Searching/
-Hash Maps	HashMaps/
+Searching	Searching/
+HashMaps	HashMaps/
 Two Pointers	TwoPointers/
 Linked Lists	LinkedList/
 Trees	Trees/
-Stack & Queue	Stack/
+Stack	Stack/
 Recursion & Backtracking	Recursion/
 Dynamic Programming	DynamicProgramming/
 Greedy	Greedy/
 Mathematics	Math/
-
-Each folder contains Java solutions to problems belonging to the respective topic.
-
 🛠️ Tech Stack
-Language: Java
-Platform: LeetCode
-IDE: IntelliJ IDEA
-Version Control: Git & GitHub
+☕ Java
+🧠 Data Structures & Algorithms
+💻 IntelliJ IDEA
+🌐 Git & GitHub
+🏆 LeetCode
 🎯 Goals
-Strengthen Data Structures & Algorithms fundamentals.
-Improve problem-solving and logical thinking.
-Master important coding patterns.
-Increase proficiency in solving Medium and Hard problems.
-Prepare for technical interviews and coding assessments.
-Maintain a consistent problem-solving habit.
-📈 Continuous Improvement
+📌 Strengthen DSA fundamentals.
+📌 Master important problem-solving patterns.
+📌 Improve Medium and Hard problem-solving skills.
+📌 Prepare for coding interviews and placements.
+📌 Maintain consistency and keep learning.
+📈 My LeetCode Journey
 
-This repository is regularly updated as I solve new problems, learn new concepts, and discover optimized approaches.
+156 / 200 Problems Completed
 
-One problem at a time. One concept at a time. Getting better every day! 💻
+🔥 44 more problems to reach my 2026 goal!
+
+💡 "Consistency beats intensity. One problem at a time!"
+
+⭐ If you find this repository helpful, feel free to explore it!
